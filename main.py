@@ -4,12 +4,12 @@
 /* 要素数noの配列vcの最大値を返す関数 */
 int max_of(const int vc[],int no)
 {
-  int max=vc[0];
+  int maxi=vc[0];
   for(int i=1;i<no;i++)
-  if(vc[i]>max)
-    max=vc[i];
+  if(vc[i]>maxi)
+    maxi=vc[i];
 
-  return max;
+  return maxi;
 }
 
 
