@@ -1,5 +1,5 @@
 #include <stdio.h>
-#define NUMBER 5 /* 人数 */
+#define NUMBER 4 /* 人数 */
 
 /* 要素数noの配列vcの最大値を返す関数 */
 int maxscore(const int vc[],int no)
